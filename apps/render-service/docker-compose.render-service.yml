@@ -1,0 +1,85 @@
+version: '3.8'
+
+services:
+  render-service:
+    build:
+      context: ..
+      dockerfile: apps/render-service/Dockerfile
+    container_name: immostory-render-service
+    restart: unless-stopped
+    ports:
+      - "4000:4000"
+    environment:
+      NODE_ENV: development
+      PORT: 4000
+
+      # Database (shared)
+      DATABASE_URL: postgresql://immostory:password@postgres:5432/immostory
+
+      # RabbitMQ (shared)
+      RABBITMQ_URL: amqp://guest:guest@rabbitmq:5672
+
+      # Redis (shared)
+      REDIS_URL: redis://redis:6379
+
+      # MinIO (shared)
+      MINIO_ENDPOINT: minio
+      MINIO_PORT: 9000
+      MINIO_ACCESS_KEY: minioadmin
+      MINIO_SECRET_KEY: minioadmin
+      MINIO_BUCKET_NAME: immostory
+      MINIO_USE_SSL: "false"
+
+      # Render Service Config
+      RENDER_MAX_CONCURRENT: 2
+      RENDER_MAX_WORKERS: 4
+      RENDER_MAX_MEMORY_MB: 4096
+      RENDER_WORKER_TIMEOUT: 600000
+      RENDER_IDLE_TIMEOUT: 300000
+
+      # Remotion Config
+      REMOTION_CONCURRENCY: 2
+      REMOTION_MAX_MEMORY: 4096
+
+      # AI Services (from main .env)
+      # OPENROUTER_API_KEY: ${OPENROUTER_API_KEY}
+      # ELEVENLABS_API_KEY: ${ELEVENLABS_API_KEY}
+      # HIGGSFIELD_API_KEY: ${HIGGSFIELD_API_KEY}
+      # FAL_KEY: ${FAL_KEY}
+
+    volumes:
+      # Mount temporary directory for video files
+      - render-tmp:/app/tmp/videos
+      # Mount node_modules for faster rebuilds
+      - render-node-modules:/app/node_modules
+
+    # Resource limits (prevent runaway renders)
+    deploy:
+      resources:
+        limits:
+          cpus: '2.0'
+          memory: 8G
+        reservations:
+          cpus: '0.5'
+          memory: 2G
+
+    healthcheck:
+      test: ["CMD", "wget", "--quiet", "--tries=1", "--spider", "http://localhost:4000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+
+    networks:
+      - immostory-network
+
+volumes:
+  render-tmp:
+    driver: local
+  render-node-modules:
+    driver: local
+
+networks:
+  immostory-network:
+    name: immostory-network
+    external: true

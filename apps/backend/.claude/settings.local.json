@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__brightdata__scrape_as_markdown",
+      "mcp__brightdata__search_engine",
+      "WebSearch",
+      "mcp__zen__apilookup",
+      "mcp__plugin_serena_serena__find_symbol"
+    ]
+  }
+}

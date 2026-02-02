@@ -1,0 +1,54 @@
+version: "3.8"
+
+services:
+  render-service:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: dakdak-render-service
+    restart: unless-stopped
+    ports:
+      - "4000:4000"
+    env_file:
+      - .env.prod
+    environment:
+      NODE_ENV: production
+      PORT: 4000
+      # Remotion Config
+      REMOTION_CONCURRENCY: 2
+      REMOTION_MAX_MEMORY: 4096
+      # Render Config
+      RENDER_MAX_CONCURRENT: 2
+      RENDER_MAX_WORKERS: 4
+      RENDER_MAX_MEMORY_MB: 4096
+    volumes:
+      - render-tmp:/app/tmp
+    deploy:
+      resources:
+        limits:
+          cpus: "2.0"
+          memory: 8G
+        reservations:
+          cpus: "0.5"
+          memory: 2G
+    healthcheck:
+      test: ["CMD", "wget", "--quiet", "--tries=1", "--spider", "http://localhost:4000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+    networks:
+      - immostory-network
+      - code_proxy  # Access to RabbitMQ, PostgreSQL, Redis in code_proxy network
+
+volumes:
+  render-tmp:
+    driver: local
+
+networks:
+  immostory-network:
+    name: immostory-network
+    external: true
+  code_proxy:
+    name: code_proxy
+    external: true

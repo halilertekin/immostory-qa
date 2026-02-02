@@ -1,0 +1,488 @@
+{
+  "common": {
+    "loading": "Chargement...",
+    "error": "Une erreur s'est produite",
+    "notFound": "Non trouvé",
+    "back": "Retour",
+    "save": "Enregistrer",
+    "cancel": "Annuler",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "view": "Voir",
+    "actions": "Actions",
+    "search": "Rechercher",
+    "filter": "Filtrer",
+    "sort": "Trier",
+    "language": "Langue",
+    "clear": "Effacer"
+  },
+  "dashboard": {
+    "title": "Tableau de bord",
+    "welcome": "Bon retour",
+    "actions": "Actions",
+    "createNew": "+ Créer une nouvelle vidéo",
+    "viewAll": "Voir toutes les vidéos",
+    "stats": {
+      "totalVideos": "Total des vidéos",
+      "completed": "Terminé",
+      "processing": "En cours"
+    },
+    "recentVideos": "Vos vidéos",
+    "noVideos": "Aucune vidéo créée pour le moment",
+    "createFirst": "Créez votre première vidéo à partir d'une URL de listing",
+    "totalVideosLabel": "Total des vidéos",
+    "completedLabel": "Terminé",
+    "processingLabel": "En cours",
+    "property": "Bien",
+    "status": "Statut",
+    "date": "Date"
+  },
+  "jobDetail": {
+    "title": "Tâche vidéo",
+    "backToJobs": "← Retour à la création",
+    "notFound": "Tâche non trouvée",
+    "loading": "Chargement...",
+    "download": "Télécharger la vidéo",
+    "downloadDirect": "Téléchargement direct",
+    "copyLink": "Copier le lien",
+    "linkCopied": "Lien copié !",
+    "share": "Partager",
+    "source": "Source",
+    "created": "Créé",
+    "status": "Statut",
+    "property": "Bien",
+    "videoReady": "Votre vidéo est prête !",
+    "videoProcessing": "Traitement de votre vidéo...",
+    "retry": "Réessayer",
+    "shareOn": "Partager sur",
+    "watchVideo": "Regarder la vidéo",
+    "downloadHD": "Télécharger en HD",
+    "progress": "Progression",
+    "preparing": "Préparation..."
+  },
+  "social": {
+    "title": "Réseaux sociaux",
+    "subtitle": "Gérez vos publications",
+    "comingSoon": "Bientôt disponible",
+    "comingSoonDesc": "Les fonctionnalités de gestion des réseaux sociaux sont en cours de développement. Bientôt, vous pourrez planifier des publications et gérer toutes vos plateformes depuis ici.",
+    "backToDashboard": "Retour au tableau de bord",
+    "createVideo": "Créer une vidéo",
+    "features": {
+      "scheduling": "Planification des publications",
+      "schedulingDesc": "Planifiez des publications pour Instagram, TikTok, YouTube et plus encore",
+      "analytics": "Tableau de bord analytique",
+      "analyticsDesc": "Suivez les performances sur toutes les plateformes en un seul endroit",
+      "autoPublish": "Publication automatique",
+      "autoPublishDesc": "Publiez automatiquement les vidéos lorsqu'elles sont prêtes"
+    }
+  },
+  "nav": {
+    "home": "Accueil",
+    "listings": "Annonces",
+    "jobs": "Tâches",
+    "videos": "Vidéos",
+    "social": "Réseaux sociaux",
+    "login": "Se connecter",
+    "register": "S'inscrire",
+    "logout": "Se déconnecter",
+    "dashboard": "Tableau de bord",
+    "profile": "Profil",
+    "settings": "Paramètres"
+  },
+  "legal": {
+    "links": {
+      "terms": "Conditions",
+      "privacy": "Confidentialité"
+    },
+    "lastUpdatedLabel": "Dernière mise à jour",
+    "terms": {
+      "title": "Conditions d'utilisation"
+    },
+    "privacy": {
+      "title": "Politique de confidentialité"
+    }
+  },
+  "home": {
+    "title": "Immostory - Automatisation immobilière belge",
+    "subtitle": "Génération de vidéos immobilières alimentée par l'IA et automatisation des réseaux sociaux",
+    "heroTitle": "Automatisez votre marketing immobilier",
+    "heroSubtitle": "Transformez les annonces immobilières en vidéos engageantes et publiez-les automatiquement sur les réseaux sociaux. Économisez des heures de travail chaque jour.",
+    "badge": {
+      "text": "Maintenant disponible en Belgique"
+    },
+    "videoPreview": {
+      "text": "Aperçu vidéo à venir"
+    },
+    "cta": {
+      "primary": "Essayer la démo gratuite",
+      "secondary": "En savoir plus"
+    },
+    "features": {
+      "title": "Tout ce dont vous avez besoin",
+      "subtitle": "Du scraping à la publication, nous gérons l'ensemble du processus pour que vous puissiez vous concentrer sur la conclusion d'affaires.",
+      "smartScraping": {
+        "title": "Scraping intelligent",
+        "description": "Collectez automatiquement les annonces d'Immoweb, Zimmo et Immoscoop."
+      },
+      "aiVideoGeneration": {
+        "title": "Génération de vidéos IA",
+        "description": "Transformez les annonces en vidéos marketing professionnelles en quelques minutes."
+      },
+      "socialAutomation": {
+        "title": "Automatisation des réseaux sociaux",
+        "description": "Publiez automatiquement sur Instagram, TikTok, YouTube et plus encore."
+      },
+      "analytics": {
+        "title": "Tableau de bord analytique",
+        "description": "Suivez les performances sur toutes les plateformes en un seul endroit."
+      }
+    },
+    "stats": {
+      "listingsProcessed": "Annonces traitées",
+      "videosCreated": "Vidéos créées",
+      "agenciesTrustUs": "Agences nous font confiance",
+      "uptime": "Disponibilité"
+    },
+    "finalCta": {
+      "title": "Prêt à transformer votre marketing ?",
+      "subtitle": "Rejoignez des centaines de professionnels de l'immobilier qui économisent du temps et concluent plus d'affaires avec Immostory.",
+      "button": "Commencer l'essai gratuit"
+    },
+    "footer": {
+      "copyright": "© 2026 Immostory. Fait avec ❤️ en Belgique."
+    }
+  },
+  "listings": {
+    "title": "Annonces immobilières",
+    "subtitle": "Parcourez les biens immobiliers en Belgique",
+    "noListings": "Aucune annonce trouvée",
+    "noListingsHint": "Créez une vidéo à partir d'une URL d'annonce pour commencer",
+    "searchPlaceholder": "Rechercher par titre, ville ou mot-clé...",
+    "search": "Rechercher",
+    "clearFilters": "Effacer les filtres",
+    "viewDetails": "Voir les détails",
+    "createVideo": "Créer une vidéo",
+    "bedrooms": "{{count}} chambres",
+    "bathrooms": "{{count}} salles de bain",
+    "livingArea": "{{area}} m²",
+    "price": "{{price}} EUR",
+    "propertyType": "Type de bien",
+    "status": "Statut",
+    "address": "Adresse",
+    "features": "Caractéristiques",
+    "energyRating": "Classe énergétique",
+    "yearBuilt": "Année de construction",
+    "landArea": "Surface du terrain",
+    "source": "Source",
+    "originalListing": "Annonce originale",
+    "backToListings": "Retour aux annonces"
+  },
+  "listingDetail": {
+    "images": "Images",
+    "noImage": "Aucune image",
+    "details": "Détails",
+    "createVideoTitle": "Créer une vidéo",
+    "createVideoDesc": "Générer une vidéo promotionnelle automatisée pour ce bien",
+    "creating": "Création...",
+    "videos": "Vidéos",
+    "watchVideo": "Regarder la vidéo",
+    "status": "Statut",
+    "language": "Langue",
+    "style": "Style",
+    "active": "Actif",
+    "sold": "Vendu",
+    "rented": "Loué",
+    "expired": "Expiré",
+    "deleted": "Supprimé",
+    "backToListings": "Retour aux annonces",
+    "bedrooms": "{{count}} chambres",
+    "bedroom": "{{count}} chambre",
+    "bathrooms": "{{count}} salles de bain",
+    "bathroom": "{{count}} salle de bain",
+    "propertyNotFound": "Bien non trouvé",
+    "videoCreateFailed": "Échec de la création de la vidéo",
+    "source": "Source",
+    "originalListing": "Annonce originale",
+    "yearBuilt": "Année de construction",
+    "landArea": "Surface du terrain",
+    "propertyStatus": "Statut",
+    "address": "Adresse",
+    "features": "Caractéristiques",
+    "energyRating": "Classe énergétique"
+  },
+  "videoJobs": {
+    "title": "Créer une vidéo à partir d'une URL",
+    "urlPlaceholder": "https://www.immoweb.be/...",
+    "create": "Créer une vidéo",
+    "creating": "Création...",
+    "generateVideo": "Générer une vidéo",
+    "generating": "Génération...",
+    "attestRequired": "Vous devez accepter les conditions d'utilisation",
+    "attestLabel": "Je confirme que j'ai le droit d'utiliser ce contenu",
+    "jobStatus": "Statut de la tâche",
+    "downloadVideo": "Télécharger la vidéo",
+    "failed": "Opération échouée",
+    "urlRequired": "L'URL est requise",
+    "attestationRequired": "Vous devez accepter les conditions d'utilisation",
+    "pasteUrl": "Collez une URL d'annonce pour créer une vidéo marketing",
+    "preview": "Aperçu",
+    "previewTitle": "Aperçu de l'annonce",
+    "previewLoading": "Récupération des données de l'annonce...",
+    "videoOptions": "Options vidéo",
+    "language": "Langue",
+    "voiceId": "ID de voix",
+    "voicePlaceholder": "Optionnel (par défaut voix française)",
+    "voiceSearchPlaceholder": "Rechercher par nom ou ID de voix",
+    "voicesEmpty": "Aucune voix ne correspond à votre recherche.",
+    "voiceRecommended": "Recommandées pour la langue sélectionnée",
+    "voiceAll": "Toutes les autres voix",
+    "voiceHelp": "Laisser vide pour utiliser la voix française par défaut",
+    "voicesLoading": "Chargement des voix...",
+    "music": "Musique de fond",
+    "musicNone": "Pas de musique",
+    "musicHelp": "Optionnel : ajoutez une piste marketing derrière la narration",
+    "musicLoading": "Chargement de la musique...",
+    "musicVolume": "Volume de la musique",
+    "outputFormat": "Format de sortie",
+    "outputFormatHelp": "Actuellement généré en 16:9 horizontal. 9:16 et 1:1 arrivent bientôt.",
+    "noImages": "Cette annonce n'a pas d'images. Veuillez utiliser une autre annonce.",
+    "pipelineNote": "Toutes les images sont utilisées avec des transitions fluides et des couvertures d'intro/outro.",
+    "avatarSettings": "Paramètres de l'avatar",
+    "avatarEnabled": "Activer le narrateur avatar",
+    "avatarId": "ID de l'avatar",
+    "avatarDefault": "Avatar par défaut",
+    "customAvatarImage": "Image d'avatar personnalisée (URL)",
+    "customAvatarPlaceholder": "https://exemple.com/avatar.png",
+    "customAvatarHelp": "Entrez l'URL de votre image d'avatar personnalisée ou cliquez sur le bouton à droite pour l'effacer.",
+    "avatarPosition": "Position",
+    "avatarRight": "Droite (Défaut)",
+    "avatarLeft": "Gauche",
+    "avatarScale": "Taille",
+    "avatarScaleHelp": "0.5 (Petit) - 1.0 (Défaut)",
+    "avatarScaleSmall": "Petit",
+    "avatarScaleDefault": "Défaut",
+    "avatarScaleLarge": "Grand",
+    "avatarsLoading": "Chargement des avatars...",
+    "avatarWithPreview": "(Avec aperçu)",
+    "renderEngine": "Moteur de rendu",
+    "rendererFFmpeg": "FFmpeg (Défaut)",
+    "rendererRemotion": "Remotion (Effet Ken Burns moderne)",
+    "rendererRemotionNote": "Le mode Remotion utilise des mouvements modernes et des arrière-plans flous.",
+    "duration": "Durée",
+    "estimatedTime": "Temps de génération estimé",
+    "minutes": "minutes",
+    "propertyType": "Type de bien",
+    "bedrooms": "Chambres",
+    "bathrooms": "Salles de bain",
+    "area": "Surface habitable",
+    "status": {
+      "pending": "En attente",
+      "scraping": "Récupération des données",
+      "awaiting_approval": "Prêt pour approbation",
+      "generating_story": "Création du script",
+      "generating_voice": "Génération de la voix",
+      "generating_subtitles": "Création des sous-titres",
+      "rendering": "Rendu de la vidéo",
+      "uploading": "Téléchargement",
+      "completed": "Terminé",
+      "failed": "Échoué",
+      "cancelled": "Annulé"
+    },
+    "progress": "{{progress}}%"
+  },
+  "auth": {
+    "signIn": "Se connecter",
+    "signingIn": "Connexion...",
+    "signUp": "Créer un compte",
+    "signUpSubtitle": "Rejoignez Immostory pour automatiser votre marketing immobilier",
+    "signInSubtitle": "Accédez à votre compte Immostory",
+    "creatingAccount": "Création du compte...",
+    "email": "Adresse e-mail",
+    "password": "Mot de passe",
+    "confirmPassword": "Confirmer le mot de passe",
+    "fullName": "Nom complet",
+    "emailPlaceholder": "vous@exemple.com",
+    "passwordPlaceholder": "••••••••",
+    "noAccount": "Vous n'avez pas de compte ?",
+    "hasAccount": "Vous avez déjà un compte ?",
+    "registerNow": "S'inscrire",
+    "signInNow": "Se connecter",
+    "passwordMismatch": "Les mots de passe ne correspondent pas",
+    "passwordTooShort": "Le mot de passe doit contenir au moins 8 caractères",
+    "agreeTo": "J'accepte les",
+    "and": "et",
+    "mustAcceptLegal": "Vous devez accepter les conditions d'utilisation et la politique de confidentialité",
+    "loginFailed": "Échec de la connexion",
+    "registerFailed": "Échec de l'inscription",
+    "validation": {
+      "required": "Ce champ est obligatoire",
+      "email": "Veuillez entrer une adresse e-mail valide",
+      "minLength": "La longueur minimale est de {{min}} caractères"
+    }
+  },
+  "video": {
+    "language": {
+      "nl": "Néerlandais",
+      "fr": "Français",
+      "en": "Anglais"
+    },
+    "style": {
+      "modern": "Moderne",
+      "classic": "Classique",
+      "luxury": "Luxe",
+      "minimalist": "Minimaliste",
+      "dynamic": "Dynamique"
+    },
+    "status": {
+      "pending": "En attente",
+      "generating_story": "Génération de l'histoire",
+      "generating_voice": "Génération de la voix",
+      "generating_subtitles": "Génération des sous-titres",
+      "composing_assets": "Composition des assets",
+      "rendering_video": "Rendu de la vidéo",
+      "uploading": "Téléchargement",
+      "completed": "Terminé",
+      "failed": "Échoué"
+    }
+  },
+  "propertyType": {
+    "apartment": "Appartement",
+    "house": "Maison",
+    "villa": "Villa",
+    "studio": "Studio",
+    "penthouse": "Penthouse",
+    "loft": "Loft",
+    "duplex": "Duplex",
+    "triplex": "Triplex",
+    "ground_floor": "Rez-de-chaussée",
+    "commercial": "Commercial",
+    "office": "Bureau",
+    "land": "Terrain",
+    "garage": "Garage",
+    "other": "Autre"
+  },
+  "source": {
+    "immoweb": "Immoweb",
+    "zimmo": "Zimmo",
+    "immoscoop": "Immoscoop"
+  },
+  "product": {
+    "title": "Marketing immobilier propulsé par l'IA",
+    "hero": "Une URL. Une vidéo professionnelle.",
+    "subtitle": "ImmoStory transforme automatiquement vos annonces immobilières en vidéos narratives convaincantes. Aucune connaissance technique requise, prêt en minutes.",
+    "stats": {
+      "videos": "500+",
+      "videosLabel": "Vidéos créées",
+      "time": "30 sec",
+      "timeLabel": "Temps moyen",
+      "satisfaction": "98%",
+      "satisfactionLabel": "Satisfaction client"
+    }
+  },
+  "howItWorks": {
+    "title": "Du lien à la vidéo en trois étapes",
+    "subtitle": "Pas de logiciel compliqué, pas d'heures de montage. ImmoStory fait le gros du travail pour vous.",
+    "step1": {
+      "number": "01",
+      "title": "Collez votre lien immobilier",
+      "description": "Copiez l'URL de votre page Immoweb, Zimmo ou autre page immobilière et collez-la dans ImmoStory."
+    },
+    "step2": {
+      "number": "02",
+      "title": "L'IA crée votre vidéo",
+      "description": "Notre AI analyse le bien, rédige une histoire convaincante et génère une vidéo professionnelle."
+    },
+    "step3": {
+      "number": "03",
+      "title": "Partagez et vendez",
+      "description": "Téléchargez votre vidéo directement ou partagez-la via les réseaux sociaux. Prêt à mettre votre bien sous les projecteurs."
+    }
+  },
+  "pricing": {
+    "title": "Des prix simples et transparents",
+    "subtitle": "Choisissez le plan qui vous convient. Aucun frais caché, annulez à tout moment.",
+    "starter": {
+      "name": "Starter",
+      "tagline": "Parfait pour commencer",
+      "price": "€49 par mois",
+      "features": [
+        "10 vidéos par mois",
+        "Qualité HD (1080p)",
+        "Templates standards",
+        "Support par e-mail"
+      ]
+    },
+    "professional": {
+      "name": "Professional",
+      "tagline": "Pour les agents actifs",
+      "badge": "Le plus choisi",
+      "price": "€99 par mois",
+      "features": [
+        "50 vidéos par mois",
+        "Qualité 4K",
+        "Image personnalisée",
+        "Support prioritaire",
+        "Formats réseaux sociaux"
+      ]
+    },
+    "enterprise": {
+      "name": "Enterprise",
+      "tagline": "Pour les bureaux & équipes",
+      "price": "Sur mesure",
+      "features": [
+        "Vidéos illimitées",
+        "Gestionnaire de compte dédié",
+        "Accès API",
+        "Intégrations personnalisées",
+        "Garantie SLA"
+      ]
+    }
+  },
+  "forAgents": {
+    "title": "Pourquoi ImmoStory",
+    "subtitle": "Plus de ventes, moins de travail",
+    "description": "Découvrez pourquoi des centaines d'agents choisissent ImmoStory AI",
+    "benefit1": {
+      "title": "Gagnez des heures par annonce",
+      "description": "Ce qui prend normalement des heures, ImmoStory le fait en secondes. Concentrez-vous sur ce que vous savez faire: vendre."
+    },
+    "benefit2": {
+      "title": "Qualité constante",
+      "description": "Chaque vidéo a le même aspect professionnel. Plus de variation de qualité."
+    },
+    "benefit3": {
+      "title": "Aucune compétence technique",
+      "description": "Si vous pouvez copier un lien, vous pouvez créer une vidéo. C'est aussi simple que ça."
+    },
+    "benefit4": {
+      "title": "Conçu pour les agents",
+      "description": "Spécifiquement développé pour le marché immobilier. Nous comprenons votre flux de travail et vos besoins."
+    },
+    "story": {
+      "title": "Chaque histoire mérite une présentation professionnelle",
+      "description": "Chez ImmoStory, nous croyons que chaque bien a une histoire unique. Notre IA comprend non seulement les faits, mais aussi l'émotion qui fait d'une maison une maison. Avec les bons mots et images, nous créons des vidéos qui touchent les acheteurs potentiels et incitent à l'action."
+    }
+  },
+  "cta": {
+    "ready": "Prêt à transformer vos présentations immobilières?",
+    "join": "Rejoignez les centaines d'agents qui vendent plus vite avec ImmoStory AI. Commencez votre essai gratuit aujourd'hui.",
+    "noCredit": "Aucune carte de crédit requise • 14 jours gratuits • Toujours annulable"
+  },
+  "checkout": {
+    "success_title": "Paiement Réussi!",
+    "success_message": "Merci pour votre achat. Votre vidéo est en cours de préparation.",
+    "cancel_title": "Paiement Annulé",
+    "cancel_message": "Votre paiement a été annulé. Aucun frais n'a été effectué.",
+    "next_steps": "Ce qui se passe maintenant:",
+    "step1": "Nous traitons votre vidéo",
+    "step2": "Vous recevrez un e-mail avec le lien de téléchargement",
+    "step3": "Téléchargez votre vidéo en haute qualité",
+    "view_jobs": "Voir Mes Vidéos",
+    "back_home": "Retour à l'Accueil",
+    "return_to_jobs": "Retour à Mes Vidéos",
+    "try_again": "Voulez-vous réessayer?",
+    "retry_message": "Vous pouvez réessayer à tout moment. Votre vidéo est toujours disponible.",
+    "need_help": "Besoin d'aide?",
+    "contact_support": "Contacter le support"
+  }
+}

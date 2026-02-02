@@ -1,0 +1,21 @@
+# Backend .dockerignore
+# Exclude frontend and other workspace packages that aren't needed
+# But KEEP packages/database since backend imports from it
+
+node_modules
+.next
+dist
+!packages/database/dist
+!packages/shared/dist
+.git
+.env
+.env.local
+.env.*.local
+*.log
+README.md
+CLAUDE.md
+apps/web
+apps/mobile
+turbo.json
+pnpm-workspace.yaml
+.gitignore

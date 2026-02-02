@@ -1,0 +1,201 @@
+services:
+  postgresql:
+    image: postgres:16
+    container_name: immostory-postgresql
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: immostory
+      POSTGRES_USER: immostory
+      POSTGRES_PASSWORD: test123456
+    ports:
+      - "5433:5432"
+    volumes:
+      - immostory-postgres-data:/var/lib/postgresql/data
+    networks:
+      - immostory-network
+    healthcheck:
+      test: [ "CMD-SHELL", "pg_isready -U immostory -d immostory" ]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  redis:
+    image: redis:7-alpine
+    container_name: immostory-redis
+    restart: unless-stopped
+    command: [ "redis-server", "--appendonly", "yes", "--requirepass", "redis123" ]
+    ports:
+      - "6380:6379"
+    volumes:
+      - immostory-redis-data:/data
+    networks:
+      - immostory-network
+    healthcheck:
+      test: [ "CMD", "redis-cli", "-a", "redis123", "ping" ]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  rabbitmq:
+    image: rabbitmq:3-management
+    container_name: immostory-rabbitmq
+    restart: unless-stopped
+    environment:
+      RABBITMQ_DEFAULT_USER: immostory
+      RABBITMQ_DEFAULT_PASS: rabbitmq123
+    ports:
+      - "5673:5672"
+      - "15673:15672"
+    volumes:
+      - immostory-rabbitmq-data:/var/lib/rabbitmq
+    networks:
+      - immostory-network
+    healthcheck:
+      test: [ "CMD", "rabbitmq-diagnostics", "-q", "ping" ]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  minio:
+    image: minio/minio:latest
+    container_name: immostory-minio
+    restart: unless-stopped
+    command: server /data --console-address ":9001"
+    environment:
+      MINIO_ROOT_USER: immostory
+      MINIO_ROOT_PASSWORD: immostory123
+    ports:
+      - "9001:9000"
+      - "9002:9001"
+    volumes:
+      - immostory-minio-data:/data
+    networks:
+      - immostory-network
+    healthcheck:
+      test: [ "CMD", "curl", "-f", "http://localhost:9000/minio/health/ready" ]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+
+  minio-init:
+    image: minio/mc:latest
+    container_name: immostory-minio-init
+    depends_on:
+      minio:
+        condition: service_healthy
+    environment:
+      MINIO_ROOT_USER: immostory
+      MINIO_ROOT_PASSWORD: immostory123
+      MINIO_BUCKET_NAME: immostory
+    entrypoint: [ "/bin/sh", "-c" ]
+    command: >
+      mc alias set local http://minio:9000 "$${MINIO_ROOT_USER}" "$${MINIO_ROOT_PASSWORD}" && mc mb -p "local/$${MINIO_BUCKET_NAME}" || true && mc anonymous set download "local/$${MINIO_BUCKET_NAME}" || true
+    networks:
+      - immostory-network
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: immostory-backend
+    restart: unless-stopped
+    ports:
+      - "3234:3234"
+    env_file:
+      - ./backend/.env.qa
+    environment:
+      NODE_ENV: production
+      PORT: 3234
+      SWAGGER_ENABLED: "true"
+    volumes:
+      - immostory-backend-storage:/app/storage
+      - immostory-backend-tmp:/app/tmp
+    depends_on:
+      postgresql:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      rabbitmq:
+        condition: service_healthy
+      minio:
+        condition: service_healthy
+    networks:
+      - immostory-network
+
+  render-service:
+    build:
+      context: ./render-service
+      dockerfile: Dockerfile
+    container_name: immostory-render-service
+    restart: unless-stopped
+    ports:
+      - "4001:4000"
+    env_file:
+      - ./render-service/.env.qa
+    environment:
+      NODE_ENV: production
+      PORT: 4000
+    volumes:
+      - immostory-render-tmp:/app/tmp/videos
+      - immostory-render-node-modules:/app/node_modules
+    # Chromium/Remotion için gerekli izinler
+    cap_add:
+      - SYS_ADMIN
+    shm_size: '2gb'
+    security_opt:
+      - seccomp:unconfined
+    depends_on:
+      postgresql:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      rabbitmq:
+        condition: service_healthy
+      minio:
+        condition: service_healthy
+    networks:
+      - immostory-network
+
+  web:
+    build:
+      context: ./web
+      dockerfile: Dockerfile
+      args:
+        NEXT_PUBLIC_API_URL: http://localhost:3234/api/v1
+        NEXT_PUBLIC_APP_URL: http://localhost:3233
+    container_name: immostory-web
+    restart: unless-stopped
+    ports:
+      - "3233:3000"
+    env_file:
+      - ./web/.env.qa
+    environment:
+      NODE_ENV: production
+      PORT: 3000
+    depends_on:
+      backend:
+        condition: service_healthy
+    networks:
+      - immostory-network
+
+volumes:
+  immostory-postgres-data:
+    driver: local
+  immostory-redis-data:
+    driver: local
+  immostory-rabbitmq-data:
+    driver: local
+  immostory-minio-data:
+    driver: local
+  immostory-backend-storage:
+    driver: local
+  immostory-backend-tmp:
+    driver: local
+  immostory-render-tmp:
+    driver: local
+  immostory-render-node-modules:
+    driver: local
+
+networks:
+  immostory-network:
+    name: immostory-network

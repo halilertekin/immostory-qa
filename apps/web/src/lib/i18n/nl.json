@@ -1,0 +1,488 @@
+{
+  "common": {
+    "loading": "Laden...",
+    "error": "Er is een fout opgetreden",
+    "notFound": "Niet gevonden",
+    "back": "Terug",
+    "save": "Opslaan",
+    "cancel": "Annuleren",
+    "delete": "Verwijderen",
+    "edit": "Bewerken",
+    "view": "Bekijken",
+    "actions": "Acties",
+    "search": "Zoeken",
+    "filter": "Filter",
+    "sort": "Sorteren",
+    "language": "Taal",
+    "clear": "Wissen"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "welcome": "Welkom terug",
+    "actions": "Acties",
+    "createNew": "+ Nieuwe Video Maken",
+    "viewAll": "Alle Video's Bekijken",
+    "stats": {
+      "totalVideos": "Totaal Video's",
+      "completed": "Voltooid",
+      "processing": "Verwerken"
+    },
+    "recentVideos": "Uw Video's",
+    "noVideos": "Nog geen video's gemaakt",
+    "createFirst": "Maak uw eerste video van een listing URL",
+    "totalVideosLabel": "Totaal Video's",
+    "completedLabel": "Voltooid",
+    "processingLabel": "Verwerken",
+    "property": "Pand",
+    "status": "Status",
+    "date": "Datum"
+  },
+  "jobDetail": {
+    "title": "Video Taak",
+    "backToJobs": "← Terug naar Maken",
+    "notFound": "Taak niet gevonden",
+    "loading": "Laden...",
+    "download": "Video Downloaden",
+    "downloadDirect": "Direct Downloaden",
+    "copyLink": "Link Kopiëren",
+    "linkCopied": "Link gekopieerd!",
+    "share": "Delen",
+    "source": "Bron",
+    "created": "Aangemaakt",
+    "status": "Status",
+    "property": "Pand",
+    "videoReady": "Uw video is klaar!",
+    "videoProcessing": "Uw video verwerken...",
+    "retry": "Opnieuw",
+    "shareOn": "Delen op",
+    "watchVideo": "Video Bekijken",
+    "downloadHD": "HD Downloaden",
+    "progress": "Voortgang",
+    "preparing": "Voorbereiden..."
+  },
+  "social": {
+    "title": "Social Media",
+    "subtitle": "Beheer uw social posts",
+    "comingSoon": "Binnenkort Beschikbaar",
+    "comingSoonDesc": "Social media beheer functies zijn in ontwikkeling. Binnenkort kunt u posts inplannen en alle platforms beheren vanaf hier.",
+    "backToDashboard": "Terug naar Dashboard",
+    "createVideo": "Video Maken",
+    "features": {
+      "scheduling": "Post Inplannen",
+      "schedulingDesc": "Plan posts voor Instagram, TikTok, YouTube en meer",
+      "analytics": "Analytics Dashboard",
+      "analyticsDesc": "Volg prestaties op alle platforms op één plek",
+      "autoPublish": "Auto-Publiceren",
+      "autoPublishDesc": "Publiceer automatisch video's wanneer ze klaar zijn"
+    }
+  },
+  "nav": {
+    "home": "Startpagina",
+    "listings": "Pandlijst",
+    "jobs": "Taken",
+    "videos": "Video's",
+    "social": "Social",
+    "login": "Inloggen",
+    "register": "Registreren",
+    "logout": "Uitloggen",
+    "dashboard": "Dashboard",
+    "profile": "Profiel",
+    "settings": "Instellingen"
+  },
+  "legal": {
+    "links": {
+      "terms": "Voorwaarden",
+      "privacy": "Privacy"
+    },
+    "lastUpdatedLabel": "Laatst bijgewerkt",
+    "terms": {
+      "title": "Gebruiksvoorwaarden"
+    },
+    "privacy": {
+      "title": "Privacybeleid"
+    }
+  },
+  "home": {
+    "title": "Immostory - Belgische Automatisering Voor Onroerend Goed",
+    "subtitle": "AI-aangedreven videogeneratie voor onroerend goed en automatisering van social media",
+    "heroTitle": "Automatiseer Uw Onroerend Goed Marketing",
+    "heroSubtitle": "Transformeer pandlisting naar boeiende video's en publiceer ze automatisch op social media. Bespaar uren werk elke dag.",
+    "badge": {
+      "text": "Nu beschikbaar in België"
+    },
+    "videoPreview": {
+      "text": "Video preview binnenkort beschikbaar"
+    },
+    "cta": {
+      "primary": "Probeer Gratis Demo",
+      "secondary": "Meer Informatie"
+    },
+    "features": {
+      "title": "Alles Wat U Nodig Heeft",
+      "subtitle": "Van scrapen tot publiceren, wij hanteren het hele proces zodat u zich kunt focussen op deals sluiten.",
+      "smartScraping": {
+        "title": "Slim Scrapen",
+        "description": "Verzamel automatisch listings van Immoweb, Zimmo en Immoscoop."
+      },
+      "aiVideoGeneration": {
+        "title": "AI Videogeneratie",
+        "description": "Transformeer listings naar professionele marketingvideo's in minuten."
+      },
+      "socialAutomation": {
+        "title": "Social Media Automatisering",
+        "description": "Publiceer automatisch op Instagram, TikTok, YouTube en meer."
+      },
+      "analytics": {
+        "title": "Analytics Dashboard",
+        "description": "Volg prestaties op alle platforms op één plek."
+      }
+    },
+    "stats": {
+      "listingsProcessed": "Listings Verwerkt",
+      "videosCreated": "Video's Gemaakt",
+      "agenciesTrustUs": "Agenties Vertrouwen Ons",
+      "uptime": "Uptime"
+    },
+    "finalCta": {
+      "title": "Klaar Om Uw Marketing Te Transformeren?",
+      "subtitle": "Sluit u aan bij honderden vastgoedprofessionals die tijd besparen en meer deals sluiten met Immostory.",
+      "button": "Start Gratis Proefperiode"
+    },
+    "footer": {
+      "copyright": "© 2026 Immostory. Gemaakt met ❤️ in België."
+    }
+  },
+  "listings": {
+    "title": "Pandlijst",
+    "subtitle": "Blader door onroerend goed in België",
+    "noListings": "Geen panden gevonden",
+    "noListingsHint": "Maak een video van een advertentie-URL om te beginnen",
+    "searchPlaceholder": "Zoek op titel, stad of trefwoord...",
+    "search": "Zoeken",
+    "clearFilters": "Filters wissen",
+    "viewDetails": "Bekijk Details",
+    "createVideo": "Video Maken",
+    "bedrooms": "{{count}} slaapkamers",
+    "bathrooms": "{{count}} badkamers",
+    "livingArea": "{{area}} m²",
+    "price": "{{price}} EUR",
+    "propertyType": "Type Pand",
+    "status": "Status",
+    "address": "Adres",
+    "features": "Kenmerken",
+    "energyRating": "Energielabel",
+    "yearBuilt": "Bouwjaar",
+    "landArea": "Perceeloppervlakte",
+    "source": "Bron",
+    "originalListing": "Originele Listing",
+    "backToListings": "Terug naar Panden"
+  },
+  "listingDetail": {
+    "images": "Afbeeldingen",
+    "noImage": "Geen Afbeelding",
+    "details": "Details",
+    "createVideoTitle": "Video Maken",
+    "createVideoDesc": "Genereer een geautomatiseerde promotievideo voor dit pand",
+    "creating": "Maken...",
+    "videos": "Video's",
+    "watchVideo": "Video Bekijken",
+    "status": "Status",
+    "language": "Taal",
+    "style": "Stijl",
+    "active": "Actief",
+    "sold": "Verkocht",
+    "rented": "Verhuurd",
+    "expired": "Verlopen",
+    "deleted": "Verwijderd",
+    "backToListings": "Terug naar Panden",
+    "bedrooms": "{{count}} slaapkamers",
+    "bedroom": "{{count}} slaapkamer",
+    "bathrooms": "{{count}} badkamers",
+    "bathroom": "{{count}} badkamer",
+    "propertyNotFound": "Pand niet gevonden",
+    "videoCreateFailed": "Video aanmaken mislukt",
+    "source": "Bron",
+    "originalListing": "Originele Listing",
+    "yearBuilt": "Bouwjaar",
+    "landArea": "Perceeloppervlakte",
+    "propertyStatus": "Status",
+    "address": "Adres",
+    "features": "Kenmerken",
+    "energyRating": "Energielabel"
+  },
+  "videoJobs": {
+    "title": "Video Maken van URL",
+    "urlPlaceholder": "https://www.immoweb.be/...",
+    "create": "Video Maken",
+    "creating": "Maken...",
+    "generateVideo": "Video Genereren",
+    "generating": "Genereren...",
+    "attestRequired": "U moet de gebruiksvoorwaarden accepteren",
+    "attestLabel": "Ik bevestig dat ik het recht heb om deze inhoud te gebruiken",
+    "jobStatus": "Taak Status",
+    "downloadVideo": "Video Downloaden",
+    "failed": "Bewerking mislukt",
+    "urlRequired": "URL is vereist",
+    "attestationRequired": "U moet de gebruiksvoorwaarden accepteren",
+    "pasteUrl": "Plak een listing-URL om een marketingvideo te maken",
+    "preview": "Voorbeeld",
+    "previewTitle": "Listing Voorbeeld",
+    "previewLoading": "Listinggegevens ophalen...",
+    "videoOptions": "Video Opties",
+    "language": "Taal",
+    "voiceId": "Stem-ID",
+    "voicePlaceholder": "Optioneel (standaard Nederlands)",
+    "voiceSearchPlaceholder": "Zoek op stemnaam of ID",
+    "voicesEmpty": "Geen stemmen gevonden voor deze zoekopdracht.",
+    "voiceRecommended": "Aanbevolen voor de geselecteerde taal",
+    "voiceAll": "Alle overige stemmen",
+    "voiceHelp": "Leeg laten gebruikt de standaard Nederlandse stem",
+    "voicesLoading": "Stemmen laden...",
+    "music": "Achtergrondmuziek",
+    "musicNone": "Geen muziek",
+    "musicHelp": "Optioneel: voeg een marketingtrack toe onder de voice-over",
+    "musicLoading": "Muziek laden...",
+    "musicVolume": "Muziekvolume",
+    "outputFormat": "Outputformaat",
+    "outputFormatHelp": "Momenteel 16:9 liggend. 9:16 en 1:1 komen binnenkort.",
+    "noImages": "Deze listing heeft geen afbeeldingen. Kies een andere listing.",
+    "pipelineNote": "Alle beelden worden gebruikt met zachte overgangen en opening/sluiting covers.",
+    "avatarSettings": "Avatar Instellingen",
+    "avatarEnabled": "Avatar verteller inschakelen",
+    "avatarId": "Avatar ID",
+    "avatarDefault": "Standaard Avatar",
+    "customAvatarImage": "Aangepaste Avatar Afbeelding (URL)",
+    "customAvatarPlaceholder": "https://voorbeeld.com/avatar.png",
+    "avatarPosition": "Positie",
+    "avatarRight": "Rechts (Standaard)",
+    "avatarLeft": "Links",
+    "avatarScale": "Grootte",
+    "avatarScaleHelp": "0.5 (Klein) - 1.0 (Standaard)",
+    "avatarScaleSmall": "Klein",
+    "avatarScaleDefault": "Standaard",
+    "avatarScaleLarge": "Groot",
+    "avatarsLoading": "Avatars laden...",
+    "avatarWithPreview": "(Met voorbeeld)",
+    "customAvatarHelp": "Voer de URL van uw aangepaste avatar-afbeelding in of klik op de knop rechts om deze te wissen.",
+    "renderEngine": "Renderer",
+    "rendererFFmpeg": "FFmpeg (Standaard)",
+    "rendererRemotion": "Remotion (Moderne Ken Burns)",
+    "rendererRemotionNote": "Remotion-modus gebruikt moderne bewegingen en vervagende achtergronden.",
+    "duration": "Duur",
+    "estimatedTime": "Geschatte generatietijd",
+    "minutes": "minuten",
+    "propertyType": "Woningtype",
+    "bedrooms": "Slaapkamers",
+    "bathrooms": "Badkamers",
+    "area": "Woonoppervlakte",
+    "status": {
+      "pending": "In afwachting",
+      "scraping": "Gegevens ophalen",
+      "awaiting_approval": "Klaar voor goedkeuring",
+      "generating_story": "Script maken",
+      "generating_voice": "Stem genereren",
+      "generating_subtitles": "Ondertitels maken",
+      "rendering": "Video renderen",
+      "uploading": "Uploaden",
+      "completed": "Voltooid",
+      "failed": "Mislukt",
+      "cancelled": "Geannuleerd"
+    },
+    "progress": "{{progress}}%"
+  },
+  "auth": {
+    "signIn": "Inloggen",
+    "signingIn": "Inloggen...",
+    "signUp": "Account Aanmaken",
+    "signUpSubtitle": "Sluit u aan bij Immostory om uw onroerend goed marketing te automatiseren",
+    "signInSubtitle": "Toegang tot uw Immostory account",
+    "creatingAccount": "Account aanmaken...",
+    "email": "E-mailadres",
+    "password": "Wachtwoord",
+    "confirmPassword": "Bevestig Wachtwoord",
+    "fullName": "Volledige Naam",
+    "emailPlaceholder": "uw@voorbeeld.be",
+    "passwordPlaceholder": "••••••••",
+    "noAccount": "Heeft u geen account?",
+    "hasAccount": "Heeft u al een account?",
+    "registerNow": "Registreren",
+    "signInNow": "Inloggen",
+    "passwordMismatch": "Wachtwoorden komen niet overeen",
+    "passwordTooShort": "Wachtwoord moet minimaal 8 tekens lang zijn",
+    "agreeTo": "Ik ga akkoord met de",
+    "and": "en",
+    "mustAcceptLegal": "U moet de gebruiksvoorwaarden en het privacybeleid accepteren",
+    "loginFailed": "Inloggen mislukt",
+    "registerFailed": "Registratie mislukt",
+    "validation": {
+      "required": "Dit veld is verplicht",
+      "email": "Voer een geldig e-mailadres in",
+      "minLength": "Minimale lengte is {{min}} tekens"
+    }
+  },
+  "video": {
+    "language": {
+      "nl": "Nederlands",
+      "fr": "Frans",
+      "en": "Engels"
+    },
+    "style": {
+      "modern": "Modern",
+      "classic": "Klassiek",
+      "luxury": "Luxe",
+      "minimalist": "Minimalistisch",
+      "dynamic": "Dynamisch"
+    },
+    "status": {
+      "pending": "In afwachting",
+      "generating_story": "Verhaal Genereren",
+      "generating_voice": "Stem Genereren",
+      "generating_subtitles": "Ondertiteling Genereren",
+      "composing_assets": "Assets Samenstellen",
+      "rendering_video": "Video Renderen",
+      "uploading": "Uploaden",
+      "completed": "Voltooid",
+      "failed": "Mislukt"
+    }
+  },
+  "propertyType": {
+    "apartment": "Appartement",
+    "house": "Huis",
+    "villa": "Villa",
+    "studio": "Studio",
+    "penthouse": "Penthouse",
+    "loft": "Loft",
+    "duplex": "Duplex",
+    "triplex": "Triplex",
+    "ground_floor": "Begane Grond",
+    "commercial": "Commercieel",
+    "office": "Kantoor",
+    "land": "Grond",
+    "garage": "Garage",
+    "other": "Overig"
+  },
+  "source": {
+    "immoweb": "Immoweb",
+    "zimmo": "Zimmo",
+    "immoscoop": "Immoscoop"
+  },
+  "product": {
+    "title": "AI-gedreven vastgoedmarketing",
+    "hero": "Één URL. Één professionele video.",
+    "subtitle": "ImmoStory transformeert uw woningadvertenties automatisch naar overtuigende storytelling-video's. Geen technische kennis nodig, binnen minuten klaar.",
+    "stats": {
+      "videos": "500+",
+      "videosLabel": "Video's gemaakt",
+      "time": "30 sec",
+      "timeLabel": "Gemiddelde tijd",
+      "satisfaction": "98%",
+      "satisfactionLabel": "Klanttevredenheid"
+    }
+  },
+  "howItWorks": {
+    "title": "Van link naar video in drie stappen",
+    "subtitle": "Geen ingewikkelde software, geen urenlang bewerken. ImmoStory doet het zware werk voor u.",
+    "step1": {
+      "number": "01",
+      "title": "Plak uw woninglink",
+      "description": "Kopieer de URL van uw Immoweb, Zimmo of andere woningpagina en plak deze in ImmoStory."
+    },
+    "step2": {
+      "number": "02",
+      "title": "AI creëert uw video",
+      "description": "Onze AI analyseert de woning, schrijft een overtuigend verhaal en genereert een professionele video."
+    },
+    "step3": {
+      "number": "03",
+      "title": "Deel en verkoop",
+      "description": "Download uw video direct of deel via sociale media. Klaar om uw woning in de schijnwerpers te zetten."
+    }
+  },
+  "pricing": {
+    "title": "Eenvoudige, transparante prijzen",
+    "subtitle": "Kies het plan dat bij u past. Geen verborgen kosten, opzeggen wanneer u wilt.",
+    "starter": {
+      "name": "Starter",
+      "tagline": "Perfect om te beginnen",
+      "price": "€49 per maand",
+      "features": [
+        "10 video's per maand",
+        "HD kwaliteit (1080p)",
+        "Standaard templates",
+        "E-mail support"
+      ]
+    },
+    "professional": {
+      "name": "Professional",
+      "tagline": "Voor actieve makelaars",
+      "badge": "Meest gekozen",
+      "price": "€99 per maand",
+      "features": [
+        "50 video's per maand",
+        "4K kwaliteit",
+        "Aangepaste branding",
+        "Prioriteit support",
+        "Sociale media formaten"
+      ]
+    },
+    "enterprise": {
+      "name": "Enterprise",
+      "tagline": "Voor kantoren & teams",
+      "price": "Maatwerk",
+      "features": [
+        "Onge limiteerde video's",
+        "Dedicated account manager",
+        "API toegang",
+        "Custom integraties",
+        "SLA garantie"
+      ]
+    }
+  },
+  "forAgents": {
+    "title": "Waarom ImmoStory",
+    "subtitle": "Meer verkopen, minder werk",
+    "description": "Ontdek waarom honderden makelaars al kiezen voor ImmoStory AI",
+    "benefit1": {
+      "title": "Bespaar uren per listing",
+      "description": "Wat normaal uren duurt, doet ImmoStory in seconden. Focus op waar u goed in bent: verkopen."
+    },
+    "benefit2": {
+      "title": "Constante kwaliteit",
+      "description": "Elke video heeft dezelfde professionele uitstraling. Geen variatie in kwaliteit meer."
+    },
+    "benefit3": {
+      "title": "Geen technische skills",
+      "description": "Als u een link kunt kopiëren, kunt u een video maken. Zo simpel is het."
+    },
+    "benefit4": {
+      "title": "Gebouwd voor makelaars",
+      "description": "Specifiek ontwikkeld voor de vastgoedmarkt. We begrijpen uw workflow en behoeften."
+    },
+    "story": {
+      "title": "Elk verhaal verdient een professionele presentatie",
+      "description": "Bij ImmoStory geloven we dat elke woning een uniek verhaal heeft. Onze AI begrijpt niet alleen de feiten, maar ook de emotie die een huis tot een thuis maakt. Met de juiste woorden en beelden creëren we video's die potentiële kopers raken en aanzetten tot actie."
+    }
+  },
+  "cta": {
+    "ready": "Klaar om uw woningpresentaties te transformeren?",
+    "join": "Sluit u aan bij honderden makelaars die al sneller verkopen met ImmoStory AI. Start vandaag nog uw gratis proefperiode.",
+    "noCredit": "Geen creditcard nodig • 14 dagen gratis • Altijd opzegbaar"
+  },
+  "checkout": {
+    "success_title": "Betaling Geslaagd!",
+    "success_message": "Bedankt voor uw aankoop. Uw video wordt voorbereid.",
+    "cancel_title": "Betaling Geannuleerd",
+    "cancel_message": "Uw betaling is geannuleerd. Er zijn geen kosten in rekening gebracht.",
+    "next_steps": "Wat gebeurt er nu:",
+    "step1": "Wij verwerken uw video",
+    "step2": "U ontvangt een e-mail met downloadlink",
+    "step3": "Download uw video in hoge kwaliteit",
+    "view_jobs": "Bekijk Mijn Video's",
+    "back_home": "Terug naar Home",
+    "return_to_jobs": "Terug naar Mijn Video's",
+    "try_again": "Wilt u het opnieuw proberen?",
+    "retry_message": "U kunt op elk moment opnieuw proberen. Uw video is nog beschikbaar.",
+    "need_help": "Hulp nodig?",
+    "contact_support": "Neem contact op"
+  }
+}

@@ -1,0 +1,23 @@
+# dependencies
+/node_modules
+
+# build
+/dist
+
+# env
+
+
+# logs
+logs/
+*.log
+
+# tooling
+.turbo/
+
+# local packages
+/packages/*/node_modules
+/packages/*/dist
+
+# misc
+.DS_Store
+*.tsbuildinfo
