@@ -50,7 +50,7 @@
     "@remotion/renderer": "^4.0.264",
     "@types/jsonwebtoken": "^9.0.10",
     "amqplib": "^0.10.3",
-    "axios": "^1.13.2",
+    "axios": "^1.13.5",
     "bcrypt": "^5.1.1",
     "cheerio": "^1.2.0",
     "class-transformer": "^0.5.1",
