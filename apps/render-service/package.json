@@ -19,7 +19,7 @@
   "dependencies": {
     "@nestjs/common": "^10.0.0",
     "@nestjs/config": "^3.0.0",
-    "@nestjs/core": "^10.0.0",
+    "@nestjs/core": "^11.1.18",
     "@nestjs/platform-express": "^10.0.0",
     "@remotion/bundler": "^4.0.264",
     "@remotion/renderer": "^4.0.264",
